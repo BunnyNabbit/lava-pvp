@@ -10,7 +10,7 @@ importers:
     dependencies:
       classicborne:
         specifier: ^0.1.1
-        version: 0.1.1
+        version: 0.1.1(debug@4.4.3)
       tiny-typed-emitter:
         specifier: ^2.1.0
         version: 2.1.0
@@ -1432,8 +1432,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.20.0:
-    resolution: {integrity: sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1766,9 +1766,9 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.16.0:
+  axios@1.16.0(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.0
+      follow-redirects: 1.16.0(debug@4.4.3)
       form-data: 4.0.5
       proxy-from-env: 2.1.0
     transitivePeerDependencies:
@@ -1858,14 +1858,14 @@ snapshots:
     dependencies:
       smart-buffer: 4.2.0
       tiny-typed-emitter: 2.1.0
-      ws: 8.20.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  classicborne@0.1.1:
+  classicborne@0.1.1(debug@4.4.3):
     dependencies:
-      axios: 1.16.0
+      axios: 1.16.0(debug@4.4.3)
       classicborne-server-protocol: 0.6.0
       qs: 6.15.1
       smart-buffer: 4.2.0
@@ -2120,7 +2120,9 @@ snapshots:
 
   flatted@3.4.2: {}
 
-  follow-redirects@1.16.0: {}
+  follow-redirects@1.16.0(debug@4.4.3):
+    optionalDependencies:
+      debug: 4.4.3
 
   form-data@4.0.5:
     dependencies:
@@ -3001,7 +3003,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.20.0: {}
+  ws@8.23.1: {}
 
   wsl-utils@0.4.0:
     dependencies:
